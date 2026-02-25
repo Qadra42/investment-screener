@@ -1,0 +1,7 @@
+anthropic>=0.39.0
+langgraph>=0.2.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+textual>=0.47.0
+rich>=13.0.0
+pytest>=8.0.0
